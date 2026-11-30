@@ -375,6 +375,7 @@
   <ul class="nav-links">
     <li><a href="#inicio">Inicio</a></li>
     <li><a href="#nosotros">Nosotros</a></li>
+    <li><a href="#creadoras">Creadoras</a></li>
     <li><a href="#ingredientes">Ingredientes</a></li>
     <li><a href="#materias-primas">Materias Primas</a></li>
     <li><a href="#productos">Productos</a></li>
@@ -384,8 +385,9 @@
 </nav>
 <div class="nav-overlay" id="overlay">
   <a href="#inicio"       onclick="closeMenu()">Inicio</a>
-  <a href="#nosotros"     onclick="closeMenu()">Nosotros</a>
-  <a href="#ingredientes" onclick="closeMenu()">Ingredientes</a>
+  <a href="#nosotros"       onclick="closeMenu()">Nosotros</a>
+  <a href="#creadoras"      onclick="closeMenu()">Creadoras</a>
+  <a href="#ingredientes"   onclick="closeMenu()">Ingredientes</a>
   <a href="#materias-primas" onclick="closeMenu()">Materias Primas</a>
   <a href="#productos"    onclick="closeMenu()">Productos</a>
   <a href="#contacto"     onclick="closeMenu()">Contacto</a>
@@ -472,7 +474,56 @@
   </div>
 </section>
 
-<!-- MATERIAS PRIMAS (Asociados + Cúrcuma) -->
+<!-- CREADORAS -->
+<section id="creadoras" style="background:linear-gradient(135deg,var(--ca) 0%,var(--ar) 100%);padding:90px 48px">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1.4fr;gap:64px;align-items:center" class="reveal">
+
+      <!-- Foto -->
+      <div style="border-radius:var(--rl);overflow:hidden;box-shadow:var(--shl)">
+        <img src="creadoras.jpeg" alt="Michelle Monzón, Javiera Rojas y Rocío Aeloiza — Creadoras de TerraLuz"
+             style="width:100%;object-fit:cover;display:block;transition:transform .6s ease"
+             onmouseover="this.style.transform='scale(1.03)'"
+             onmouseout="this.style.transform='scale(1)'">
+      </div>
+
+      <!-- Texto -->
+      <div class="reveal d2">
+        <span class="chip">Quiénes somos</span>
+        <h2 class="sec-tt" style="color:var(--vb)">Las <span style="color:var(--d)">Creadoras</span></h2>
+
+        <p style="font-size:.95rem;color:var(--gr);line-height:1.9;margin-bottom:18px">
+          Hola, somos <strong style="color:var(--vb)">Michelle Monzón, Javiera Rojas y Rocío Aeloiza</strong>, estudiantes de la carrera de Estética Profesional de AIEP, sede Viña del Mar.
+        </p>
+        <p style="font-size:.95rem;color:var(--gr);line-height:1.9;margin-bottom:18px">
+          Somos las creadoras de TerraLuz, una marca de cosmética circular que nace con el propósito de transformar los subproductos de las viñas artesanales del Litoral Central en una innovadora línea de productos para el cuidado de la piel, incorporando el potencial de ingredientes como la uva y la cúrcuma.
+        </p>
+        <p style="font-size:.95rem;color:var(--gr);line-height:1.9;margin-bottom:18px">
+          Nuestro proyecto une la ciencia estética, la innovación y el compromiso con el medioambiente, dando una segunda vida a recursos que muchas veces son descartados. Además, creemos que la belleza debe ser inclusiva y estar al alcance de todas las personas, por eso incorporamos la accesibilidad como parte de nuestra identidad.
+        </p>
+        <p style="font-size:.95rem;color:var(--gr);line-height:1.9;margin-bottom:28px">
+          En TerraLuz buscamos mucho más que crear cosméticos: queremos generar un impacto positivo en nuestra comunidad, promover el consumo consciente y poner en valor los recursos de nuestra región.
+        </p>
+
+        <!-- Frase final destacada -->
+        <blockquote style="font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(1.05rem,2.2vw,1.3rem);color:var(--vb);padding-left:20px;border-left:3px solid var(--d);line-height:1.6">
+          "Somos TerraLuz: belleza que cuida tu piel, respeta la tierra y transforma el futuro."
+        </blockquote>
+
+        <!-- Nombres en chips -->
+        <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:28px">
+          <span style="background:var(--vb);color:var(--cr);padding:7px 20px;border-radius:50px;font-size:.82rem;font-weight:700">Michelle Monzón</span>
+          <span style="background:var(--vb);color:var(--cr);padding:7px 20px;border-radius:50px;font-size:.82rem;font-weight:700">Javiera Rojas</span>
+          <span style="background:var(--vb);color:var(--cr);padding:7px 20px;border-radius:50px;font-size:.82rem;font-weight:700">Rocío Aeloiza</span>
+        </div>
+        <p style="font-size:.78rem;color:var(--gr);margin-top:12px;letter-spacing:.5px">Estética Profesional · AIEP Viña del Mar</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- VIÑA CATRALA -->
 <section id="materias-primas" style="background:linear-gradient(135deg,var(--vb) 0%,#0f2e0f 100%);padding:80px 48px">
   <div class="container">
 
@@ -650,7 +701,7 @@
       <!-- Aceite Corporal -->
       <div class="pcard reveal d2">
         <div class="pcard-photo">
-          <img src="aceite.jpeg" alt="Aceite Corporal Antiinflamatorio TerraLuz Uva y Cúrcuma" loading="lazy">
+          <img src="aceite2.jpeg" alt="Aceite Corporal Antiinflamatorio TerraLuz Uva y Cúrcuma" loading="lazy">
           <div class="pcard-photo-ov"></div>
           <span class="pcard-pill">120 ml</span>
         </div>
